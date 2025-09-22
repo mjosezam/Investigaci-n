@@ -1,0 +1,17 @@
+python-dotenv
+langchain-core
+langgraph
+requests
+chromadb
+scidownl
+pyperclip
+beautifulsoup4
+rich
+pandas
+unstructured[pdf]
+PyMuPDF
+langchain-google-genai
+bibtexparser
+pprint
+bertopic
+scikit-learn
